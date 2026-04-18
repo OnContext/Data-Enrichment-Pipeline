@@ -1,0 +1,6 @@
+fastapi>=0.136.0
+uvicorn[standard]>=0.32
+httpx>=0.27
+beautifulsoup4>=4.12
+langdetect>=1.0.9
+pydantic>=2.13
